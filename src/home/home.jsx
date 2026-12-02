@@ -90,7 +90,7 @@ function Home() {
             <div className="bg-orange-100 p-6 rounded-full">
               <FaExclamationTriangle className="text-orange-700 text-5xl" />
             </div>
-            <h2 className="text-2xl font-semibold text-gray-800">Reminder</h2>
+            <h2 className="text-2xl font-semibold text-gray-800">Reminder for the stocks</h2>
           </Link>
 
         </div>
